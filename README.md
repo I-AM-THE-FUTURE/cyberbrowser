@@ -71,3 +71,7 @@ Android 6.0 and newer.
 Форкове и приноси са добре дошли. / Forks and contributions are welcome.
 
 От I-AM-THE-FUTURE.
+
+
+## Други приложения / More apps
+Всички приложения на едно място: [Каталог / Catalogue](https://github.com/I-AM-THE-FUTURE) · [Облак / Oblak](https://github.com/I-AM-THE-FUTURE/oblak) · [Китарен тунер / Guitar tuner](https://github.com/I-AM-THE-FUTURE/kitaren-tuner) · [Шах Wi-Fi / Chess WiFi](https://github.com/I-AM-THE-FUTURE/chess-wifi) · [Измери AR / Izmeri AR](https://github.com/I-AM-THE-FUTURE/izmeri-ar)
